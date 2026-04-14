@@ -3,3 +3,11 @@
 /* header */
 @import url(header/superinfo.css);
 @import url(header/menu.css);
+
+/* atalhos */
+@import url(atalhos/atalhos.css);
+
+/* Main */
+@import url(main/introducao.css);
+@import url(main/produtos.css);
+@import url(main/preco.css);
