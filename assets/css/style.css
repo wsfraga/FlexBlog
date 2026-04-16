@@ -11,3 +11,8 @@
 @import url(main/introducao.css);
 @import url(main/produtos.css);
 @import url(main/preco.css);
+@import url(main/qualidade.css);
+
+/* newslatter */
+ @import url(footer/newsletter.css);
+ @import url(footer/footer.css);
